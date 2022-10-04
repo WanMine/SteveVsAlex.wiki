@@ -27,3 +27,6 @@ Currently available engines:
 - Electric Vehicle Engine: Works with electricity, has a max capacity of 1,5M FE (1500000 FE).
 
 - Combustion Vehicle Engine: Works with any item that can be used as fuel.
+
+Other:
+- Heal Vehicle: When used on your vehicle, it will heal 1 HP (The vehicles have golden hearts too).
